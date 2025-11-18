@@ -1,0 +1,45 @@
+{
+  question: 'What relationship was Ruth to Naomi?',
+  answer: [
+    { text: 'sister', correct: false },
+    { text: 'aunt', correct: false },
+    { text: 'mother', correct: false },
+    { text: 'Daughter-in-law', correct: true },
+  ],
+},
+{
+  question: 'What is the first line of the Lord’s Prayer? ',
+  answer: [
+    { text: 'Our Father which art in heaven', correct: true },
+    { text: 'it is finished', correct: false },
+    { text: 'Now i lay me down to sleep, i pray the Lord my soul to keep', correct: false },
+    { text: 'Hail Mary, full of grace, the Lord is with thee', correct: false },
+  ],
+},
+{
+  question: 'At Christ’s crucifixion what did the soldiers place on his head?',
+  answer: [
+    { text: 'helmet', correct: false },
+    { text: 'crown of Thorns', correct: true },
+    { text: 'hands', correct: false },
+    { text: 'water', correct: false },
+  ],
+},
+{
+  question: 'Which creature tricked Eve into eating of the forbidden fruit?',
+  answer: [
+    { text: 'dove', correct: false },
+    { text: 'lion', correct: false },
+    { text: 'Serpent', correct: true },
+    { text: 'rabbit', correct: false },
+  ],
+},
+{
+  question: 'Who, when accused of being with Jesus, lied and said that he did not know him, three times?',
+  answer: [
+    { text: 'Peter', correct: false },
+    { text: 'John', correct: false },
+    { text: 'Simon Peter', correct: true },
+    { text: 'Matthew', correct: false },
+  ],
+},
